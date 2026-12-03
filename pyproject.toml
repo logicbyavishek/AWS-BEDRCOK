@@ -1,0 +1,20 @@
+[project]
+name = "awsbedrock"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "AVISHEK DUTTA", email = "109311355+logicbyavishek@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "boto3>=1.44.18",
+    "jupyter>=1.1.1",
+]
+
+[project.scripts]
+awsbedrock = "awsbedrock:main"
+
+[build-system]
+requires = ["uv_build>=0.12.20,<0.13.0"]
+build-backend = "uv_build"
