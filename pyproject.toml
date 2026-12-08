@@ -9,7 +9,9 @@ authors = [
 requires-python = ">=3.11"
 dependencies = [
     "boto3>=1.44.18",
+    "ipykernel>=7.4.0",
     "jupyter>=1.1.1",
+    "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
